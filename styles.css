@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+#cv-container {
+    margin: 20px;
+    padding: 5% 10%;
+    border: 2px solid #000;
+    text-align: left;
+}
+
+.section-container {
+    margin: 2rem 0;
+}
+
+.color-green {
+    color: #2f9e44;
+}
+
+.color-blue {
+    color: #1971c2;
+}
